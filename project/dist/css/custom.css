@@ -1,0 +1,40 @@
+/* =========================
+   SIDEBAR FULL PINK
+========================= */
+.app-sidebar {
+  background-color: #f8bbd0 !important;
+}
+
+/* LOGO AREA */
+.app-sidebar .brand-link {
+  background-color: #f06292 !important;
+}
+
+/* TEKS LOGO */
+.app-sidebar .brand-text {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+/* MENU TEXT & ICON */
+.app-sidebar .nav-link,
+.app-sidebar .nav-icon {
+  color: #4a0033 !important;
+}
+
+/* MENU AKTIF */
+.app-sidebar .nav-link.active {
+  background-color: #f48fb1 !important;
+  color: #ffffff !important;
+}
+
+/* HOVER MENU */
+.app-sidebar .nav-link:hover {
+  background-color: #f48fb1 !important;
+  color: #ffffff !important;
+}
+
+/* ICON HOVER */
+.app-sidebar .nav-link:hover .nav-icon {
+  color: #ffffff !important;
+}
